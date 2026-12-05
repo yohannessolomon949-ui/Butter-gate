@@ -1,0 +1,6 @@
+{
+  "name": "ScopeGate",
+  "description": "Developer platform for AI agent permissions, tool-call policy sandboxing, audit logging, and TypeScript SDK generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
