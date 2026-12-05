@@ -1,0 +1,6 @@
+{
+  "name": "Butter Gate",
+  "description": "Approval firewall for AI agents with tool-call permissions, policy sandboxing, audit logging, and TypeScript SDK generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
